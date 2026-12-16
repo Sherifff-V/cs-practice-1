@@ -1,0 +1,32 @@
+Rows read: 1704
+Average life expectancy: 59.47 years
+Maximum life expectancy in a country-year: 82.60 years
+Continent with highest average life expectancy: Oceania (74.33 years)
+Average life expectancy by year:
+  1952: 49.06 years
+  1957: 51.51 years
+  1962: 53.61 years
+  1967: 55.68 years
+  1972: 57.65 years
+  1977: 59.57 years
+  1982: 61.53 years
+  1987: 63.21 years
+  1992: 64.16 years
+  1997: 65.01 years
+  2002: 65.69 years
+  2007: 67.01 years
+Europe vs Africa average life expectancy: Europe 71.90 years; Africa 48.87 years
+Mean estimated GDP per country-year (population x GDP per capita): $186,809,560,507
+Average life expectancy by continent:
+  Africa: 48.87 years
+  Americas: 64.66 years
+  Asia: 60.06 years
+  Europe: 71.90 years
+  Oceania: 74.33 years
+
+NumPy: lifeExp shape=(1704,), mean=59.47, max=82.60, above_mean=895
+NumPy: GDP-per-capita/lifeExp table shape=(1704, 2)
+First 3 rows:
+[[779.4453145  28.801    ]
+ [820.8530296  30.332    ]
+ [853.10071    31.997    ]]
