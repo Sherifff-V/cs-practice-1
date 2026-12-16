@@ -1,1 +1,3 @@
-DataLens dashboard not yet created or published. The project includes the source data and dashboard specification in README.md. Create the dashboard in an authenticated DataLens session, enable public viewing, then replace this note with the public URL.
+https://datalens.ru/btec4wgt7djmt-gapminder-prodolzhitelnost-zhizni
+
+Публичный доступ по ссылке пока не включён.
